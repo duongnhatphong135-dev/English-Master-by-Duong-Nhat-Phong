@@ -1,0 +1,6 @@
+{
+  "name": "English Master",
+  "description": "Trợ lý học tiếng Anh với Flashcard phát âm chuẩn, luyện tập ngữ pháp đa dạng, tự động chấm điểm và thống kê kết quả.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
